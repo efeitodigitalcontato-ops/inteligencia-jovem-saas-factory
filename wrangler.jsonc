@@ -1,0 +1,33 @@
+{
+  "name": "inteligencia-jovem-saas-factory",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-21",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/api/*"
+    ]
+  },
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1,
+      "persist": true,
+      "invocation_logs": true
+    },
+    "traces": {
+      "enabled": true,
+      "persist": true,
+      "head_sampling_rate": 1
+    }
+  },
+  "vars": {
+    "SUPABASE_URL": "https://ggyjyfwjcuvsralvaeyr.supabase.co",
+    "SUPABASE_ANON_KEY": "sb_publishable__dq5ceYINm7OtK1aGF8MVA__xV4ApTf",
+    "GOOGLE_CLIENT_ID": "888645008828-4mguptjjn7cg49ujvdgjb88a7615cp12.apps.googleusercontent.com",
+    "CLOUDFLARE_ACCOUNT_ID": "36f96c6746e0001b4d7ad66923fdb212"
+  }
+}
